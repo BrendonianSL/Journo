@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { satoshi } from './fonts/page-fonts';
+import { satoshi, outfit, tanker } from './fonts/page-fonts';
 import { cn } from "@/lib/utils";
 import useJournoStore from '@/state/JournoStore/journo-store';
 
@@ -11,13 +11,13 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
 
-  useJournoStore.subscribe((state) => {
+  useJournoStore.subscribe((state, prev) => {
     document.documentElement.classList.toggle('dark', state.theme === 'dark');
   })
   return (
     <html
       lang="en"
-      className={cn("h-full", "antialiased", "bg-ui-dark-midground", satoshi.variable, "font-sans")}
+      className={cn("h-full", "antialiased", "bg-ui-dark-midground", satoshi.variable, outfit.variable, tanker.variable, "font-sans")}
     >
       <body className="min-h-full flex flex-col">
           {children}
