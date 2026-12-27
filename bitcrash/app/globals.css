@@ -155,7 +155,7 @@
 
 @layer components {
   .heading {
-    @apply text-4xl font-heading text-white;
+    @apply text-4xl font-heading text-white tracking-wider;
   }
 }
 
