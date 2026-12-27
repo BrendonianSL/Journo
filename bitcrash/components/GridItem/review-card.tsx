@@ -19,7 +19,7 @@ const ReviewCard = ({ title, desc, contentType }: GridItemProps) => {
             <div className='absolute top-0 left-0 w-full h-full bg-linear-to-b from-transparent to-black/50' />
             <div className='relative z-10 text-white'>
                 <h2 className='text-2xl font-bold'>{title}</h2>
-                <p className='line-clamp-2 text-balance text-sm'>{desc}</p>
+                <p className='line-clamp-2 text-sm'>{desc}</p>
             </div>
         </motion.div>
     )

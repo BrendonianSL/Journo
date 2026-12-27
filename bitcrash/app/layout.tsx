@@ -10,6 +10,10 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
+
+  useJournoStore.subscribe((state) => {
+    document.documentElement.classList.toggle('dark', state.theme === 'dark');
+  })
   return (
     <html
       lang="en"

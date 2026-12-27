@@ -4,27 +4,27 @@ import localFont from 'next/font/local';
 const satoshi = localFont({
     src: [
     {
-      path: './Satoshi-Light.otf',
+      path: './Satoshi/Satoshi-Light.otf',
       style: 'normal',
       weight: '300',
     },
     {
-      path: './Satoshi-Regular.otf',
+      path: './Satoshi/Satoshi-Regular.otf',
       style: 'normal',
       weight: '400',
     },
     {
-      path: './Satoshi-Medium.otf',
+      path: './Satoshi/Satoshi-Medium.otf',
       style: 'normal',
       weight: '500',
     },
     {
-      path: './Satoshi-Bold.otf',
+      path: './Satoshi/Satoshi-Bold.otf',
       style: 'normal',
       weight: '700',
     },
     {
-      path: './Satoshi-Black.otf',
+      path: './Satoshi/Satoshi-Black.otf',
       style: 'normal',
       weight: '900',
     }
