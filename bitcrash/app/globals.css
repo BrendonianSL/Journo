@@ -16,7 +16,7 @@
   --satoshi: "Satoshi";
   --outfit: "Outfit";
   --tanker: "Tanker";
-  --brand: #2b59ff;
+  --brand: #2b59ff; /* Tangerine Dream #F25C54. Coral Glow #F25C54. Vibrant Coral #F27059 & #F25C54. */
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
