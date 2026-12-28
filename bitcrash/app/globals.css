@@ -2,23 +2,21 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
-/* @custom-variant dark (&:is(.dark *)); */
+@custom-variant dark (&:is(.dark *));
 
 :root {
-  --ui-light-background: "#FAF9F6";
-  --ui-light-midground: "#F2F0EB";
-  --ui-light-foreground: "##18181B";
-  --ui-light-border: "#E4E2DC";
-  --ui-dark-background: "#121214";
-  --ui-dark-midground: "#1A1A1E";
-  --ui-dark-foreground: "#F2F1EC";
-  --ui-dark-border: "#2A2A30";
+  --ui-light-background: #f8f8f8;
+  --ui-light-midground: #fff;
+  --ui-light-foreground: #18181b;
+  --ui-light-border: #cfcfcf;
+  --ui-dark-background: #121214;
+  --ui-dark-midground: #1d1d20;
+  --ui-dark-foreground: #2f2f2f;
+  --ui-dark-border: #2a2a30;
   --satoshi: "Satoshi";
   --outfit: "Outfit";
   --tanker: "Tanker";
   --brand: #2b59ff; /* Tangerine Dream #F25C54. Coral Glow #F25C54. Vibrant Coral #F27059 & #F25C54. */
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
@@ -53,6 +51,7 @@
 
 @theme inline {
   --color-ui-light-background: var(--ui-light-background);
+  --color-test: #123456;
   --color-ui-light-midground: var(--ui-light-midground);
   --color-ui-light-foreground: var(--ui-light-foreground);
   --color-ui-light-border: var(--ui-light-border);
